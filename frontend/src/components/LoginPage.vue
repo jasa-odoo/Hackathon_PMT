@@ -101,7 +101,7 @@ const handleLogin = async () => {
 
 const switchToRegister = () => {
   // Navigate to register page or show register form
-  alert('Register functionality would be implemented here')
+   router.push('/SignUp')
 }
 </script>
 

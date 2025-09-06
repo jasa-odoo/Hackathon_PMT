@@ -5,6 +5,7 @@ import ProjectsView from '../views/ProjectsView.vue'
 import TeamView from '../views/TeamView.vue'
 import ReportsView from '../views/ReportsView.vue'
 import LoginPage from '../components/LoginPage.vue'
+import SignUp from '../components/SignUp.vue'
 
 const routes = [
   {
@@ -16,6 +17,12 @@ const routes = [
     name: 'Login',
     component: LoginPage
   },
+  {
+    path:'/signup',
+    name:'SignUp',
+    component: SignUp
+  }
+  ,
   {
     path: '/dashboard',
     name: 'Dashboard',
