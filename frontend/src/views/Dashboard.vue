@@ -5,7 +5,7 @@
     <div class="dashboard-content">
       <!-- Welcome Section -->
       <div class="welcome-section">
-        <h1 class="welcome-title">Welcome back, {{ user.name }}! 👋</h1>
+        <h1 class="welcome-title">Welcome back, Prasanth K 👋</h1>
         <p class="welcome-subtitle">Here's what's happening with your projects today</p>
       </div>
       

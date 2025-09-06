@@ -6,6 +6,7 @@ import TeamView from '../views/TeamView.vue'
 import ReportsView from '../views/ReportsView.vue'
 import LoginPage from '../components/LoginPage.vue'
 import SignUp from '../components/SignUp.vue'
+import Profile from '../views/Profile.vue'
 
 const routes = [
   {
